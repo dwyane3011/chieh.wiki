@@ -307,38 +307,17 @@
 
 ---
 
-# 5. 约束条件
+# 附录
 
-## 5.1 技术约束
-- 必须使用Java 8
-- 必须使用MySQL数据库
-- 必须支持容器化部署
-
-## 5.2 业务约束
-- 作为公司基础能力，需开放给其他部门使用
-- 需提供完整的API接口
-- 需支持跨应用SSO
-
-## 5.3 合规要求
-- 符合《网络安全法》
-- 符合《个人信息保护法》
-- 实名信息需加密存储
-- 用户数据不得泄露
-
----
-
-## 附录
-
-### A. 术语表
+## A. 术语表
 - **SSO**: Single Sign-On，单点登录
 - **MFA**: Multi-Factor Authentication，多因素认证
 - **JWT**: JSON Web Token
 - **OAuth 2.0**: 开放授权标准
 - **TOTP**: Time-based One-Time Password，基于时间的一次性密码
 - **QPS**: Queries Per Second，每秒查询数
-- **P95**: 95分位数，表示95%的请求响应时间
 
-### B. 参考资料
+## B. 参考资料
 - OAuth 2.0 RFC 6749
 - OpenID Connect Core 1.0
 - OWASP认证备忘单
